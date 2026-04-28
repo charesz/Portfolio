@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | [MC Canete]</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+  </head>
+
+<body>
+
+<nav>
+  <div class="logo">PORTFOLIO</div>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#achievements">Achievements</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#research">Research</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<section id="home" class="hero">
+  <div class="hero-container">
+    <div class="hero-text">
+      <p class="hero-subtitle">Available for Work</p>
+      <h1>Hi, I'm <span>MC Canete</span></h1>
+      <h2>Junior Data Scientist</h2>
+      <p class="hero-description">
+        I build intelligent systems and data-driven solutions using Python and R programming, 
+        focusing on machine learning, statistical analysis, and data visualization 
+        to uncover insights and solve real-world problems.
+      </p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn-primary">Get In Touch</a>
+        <a href="your-cv.pdf" class="btn-secondary">Download CV</a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <div class="image-glow"></div>
+      <img src="images/profile.jpg" alt="MC Canete">
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="skills-section">
+  <h2 class="section-title">Skillset</h2>
+  <div class="skills-wrapper">
+    
+    <div class="skills-column">
+      <h3 class="skills-header">Technical <span>Skills</span></h3>
+      
+      <div class="skill">
+        <div class="skill-title"><span>Python</span></div>
+        <div class="progress-bar"><div class="progress" data-width="90%"></div></div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-title"><span>Machine Learning</span></div>
+        <div class="progress-bar"><div class="progress" data-width="75%"></div></div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-title"><span>Data Visualization</span></div>
+        <div class="progress-bar"><div class="progress" data-width="85%"></div></div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-title"><span>R Programming</span></div>
+        <div class="progress-bar"><div class="progress" data-width="60%"></div></div>
+      </div>
+    </div>
+
+    <div class="skills-column">
+      <h3 class="skills-header">Professional <span>Skills</span></h3>
+
+      <div class="skill">
+        <div class="skill-title"><span>Creativity</span></div>
+        <div class="progress-bar"><div class="progress" data-width="95%"></div></div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-title"><span>Communication</span></div>
+        <div class="progress-bar"><div class="progress" data-width="80%"></div></div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-title"><span>Teamwork</span></div>
+        <div class="progress-bar"><div class="progress" data-width="90%"></div></div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-title"><span>Project Management</span></div>
+        <div class="progress-bar"><div class="progress" data-width="85%"></div></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="achievements">
+  <h2 class="section-title">Achievements</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="images/cert2.jpg" alt="PSC 2025"  class="zoomable" onclick="openModal(this)">
+      <h3>Philippine Startup Challenge (PSC) 2025</h3>
+      <p>Secured 2nd Place in the Philippine Startup Challenge (PSC), 
+        demonstrating excellence in innovation, problem-solving, 
+        and business strategy.
+     </p>
+    </div>
+
+    <div class="card">
+    <img src="images/cert1.jpg" alt="AI.DEAS 2025" class="zoomable" onclick="openModal(this)">
+      <h3>Hackathon AI.DEAS 2025</h3>
+      <p>Participated in an AI Hackathon, where I collaborated with 
+        a team to develop data-driven solutions using machine learning and
+        data analysis techniques.
+     </p>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2 class="section-title">Projects</h2>
+  <div class="grid projects-grid">
+    <div href="#" class="card project">
+      <img src="images/proj1.png" alt="Wildlife in Peril" class="zoomable" onclick="openModal(this)">
+      <h3>Wildlife in Peril</h3>
+      <p>An investigative data visualization project tracking 
+        the decline of critically endangered species in the Philippines
+     </p>
+      <div class="tag">R</div>
+      <div class="tag">Data Visualization</div>
+      <p>Status: Completed</p>
+    </div>
+
+    <div href="#" class="card project">
+      <img src="images/proj2.png" alt="Devil's Advocate AI" class="zoomable" onclick="openModal(this)">
+      <h3>Devil's Advocate AI</h3>
+      <p>A specialized chatbot designed to break 
+        confirmation bias by providing structured opposition.</p>
+      <div class="tag">LLM</div>
+      <div class="tag">NLP</div>
+      <p>Status: Completed</p>
+      </div>
+
+    <div href="#" class="card project">
+      <img src="images/proj3.jpg" alt="KNN:Survival Proximity" class="zoomable" onclick="openModal(this)">
+      <h3>KNN:Survival Proximity</h3>
+      <p>A machine learning study applying the KNN algorithm to a simulated disaster scenario.</p>
+      <div class="tag">ML</div>
+      <div class="tag">Python</div>
+      <p>Status: Completed</p>
+    </div>
+  </div>
+</section>
+
+<section id="research">
+  <h2 class="section-title">Research</h2>
+  
+  <div class="grid research-grid">
+
+    <div class="card">
+      <img src="images/research1.jpg" alt="Research 1">
+      <h3>BAKHAW AI: Geospatial AI Modeling of Mangrove Soil Health and Suitability </h3>
+      <p>An integrated hardware-software system designed to increase mangrove 
+        restoration success rates. By combining real-time IoT soil sensors with 
+        geospatial data, the platform uses a hierarchical machine learning framework 
+        to provide practitioners with instant species-suitability recommendations and 
+        soil health diagnostics in the field.
+     </p>
+    </div>
+
+    <div class="card">
+      <img src="images/research2.jpg" alt="Research 2">
+      <h3>Bayesian Modeling of Credit Default Risk Using Gibbs Sampling </h3>
+      <p>A study on credit risk assessment using Bayesian Logistic Regression 
+        and Pólya–Gamma augmentation. Unlike traditional models, this framework 
+        quantifies uncertainty in borrower default predictions through posterior
+         distributions, providing financial institutions with more reliable and 
+         interpretable risk insights.
+     </p>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact" class="contact-section">
+  <div class="contact-glass-wrapper">
+    
+    <div class="contact-info contact-glass">
+      <h3>Get in Touch</h3>
+      <p>I'm always open to discussing new projects, intelligent system designs, or opportunities to collaborate.</p>
+      
+      <div class="info-item">
+        <span class="icon">✉</span>
+        <span>mce.canete@email.com</span>
+      </div>
+      <div class="info-item">
+        <span class="icon">⌂</span>
+        <span>Cagayan de Oro, Philippines</span>
+      </div>
+      <div class="info-item">
+        <span class="icon">✆</span>
+        <span>+63 098 7890 678</span>
+      </div>
+    </div>
+
+    <form class="contact-form contact-glass">
+      <input type="text" placeholder="Your Name*" required>
+      <input type="email" placeholder="Email Address*" required>
+      <input type="url" placeholder="Your Website (Optional)">
+      <textarea placeholder="Write your message..." rows="5"></textarea>
+      
+      <button type="submit" class="btn-send">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<footer class="main-footer">
+  <p>&copy; 2025 Mariane Charisse Canete . All Rights Reserved.</p>
+</footer>
+
+<div id="imageModal" class="modal">
+  <span class="close-modal">&times;</span>
+  <img class="modal-content" id="fullImage">
+  <div id="caption"></div>
+</div>
+
+</body>
+</html>
